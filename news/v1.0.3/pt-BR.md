@@ -21,4 +21,4 @@ Baixe o ZIP, extraia todo o conteúdo em uma pasta própria fora da instalação
 
 Esta versão corrige problemas na descoberta UDP, preserva candidatos válidos de conexão, melhora a troca de lobbies e adiciona logs de diagnóstico limitados. Os testes no Windows e no Proton passaram; a conexão entre redes domésticas distintas ainda precisa de validação em partida. Arquivos do jogo e do Azimuth não estão incluídos.
 
-[Download e notas completas](https://github.com/anarqz/InfinityHorizon/releases/tag/v1.0.3)
+[Download e notas completas](https://github.com/InfinityMP/InfinityHorizon/releases/tag/v1.0.3)

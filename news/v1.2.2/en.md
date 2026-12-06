@@ -3,4 +3,4 @@
 
 This release fixes the updater itself, so it helps from the next update on: this one is still downloaded by the updater you have now. The hook is unchanged (0.3.0+fh2online.98). Windows installations can use the launcher updater or extract the Windows x64 ZIP into a separate launcher folder. On Linux/Steam Deck, the launcher updater applies this release; if it cannot, rerun the [Linux/Steam Deck installer](https://github.com/anarqz/InfinityHorizon/tree/v1.2.2#install-on-linux-and-steam-deck).
 
-[Download and full notes](https://github.com/anarqz/InfinityHorizon/releases/tag/v1.2.2)
+[Download and full notes](https://github.com/InfinityMP/InfinityHorizon/releases/tag/v1.2.2)

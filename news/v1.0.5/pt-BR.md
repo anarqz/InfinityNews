@@ -23,4 +23,4 @@ Esta versão mantém ativo o mapeamento da porta UDP do mundo hospedado enquanto
 
 Os 1.878 testes não-live no Windows passaram. A validação em partidas reais e no Proton continua pendente. Criem lobbies novos e testem os dois sentidos (cada um hospedando).
 
-[Download e notas completas](https://github.com/anarqz/InfinityHorizon/releases/tag/v1.0.5)
+[Download e notas completas](https://github.com/InfinityMP/InfinityHorizon/releases/tag/v1.0.5)

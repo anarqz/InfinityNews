@@ -24,4 +24,4 @@ Esta versão usa uma conexão HTTPS IPv4 dedicada ao matchmaking para manter a f
 
 Os 1.875 testes não-live no Windows passaram. A validação do novo transporte no Proton e em partidas reais continua pendente. Criem lobbies novos ao testar. Arquivos do jogo e do Azimuth não estão incluídos.
 
-[Download e notas completas](https://github.com/anarqz/InfinityHorizon/releases/tag/v1.0.4)
+[Download e notas completas](https://github.com/InfinityMP/InfinityHorizon/releases/tag/v1.0.4)

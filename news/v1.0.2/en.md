@@ -19,4 +19,4 @@ Baixe o ZIP, extraia todo o conteúdo em uma pasta própria fora da instalação
 
 Windows antivirus blocked the upstream Extra Options winmm.dll during testing on this PC; the launcher now explains that failure. / O antivírus do Windows bloqueou o winmm.dll original do Extra Options durante o teste neste PC; o launcher agora explica essa falha.
 
-[Download and full notes](https://github.com/anarqz/InfinityHorizon/releases/tag/v1.0.2)
+[Download and full notes](https://github.com/InfinityMP/InfinityHorizon/releases/tag/v1.0.2)

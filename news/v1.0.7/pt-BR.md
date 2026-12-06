@@ -6,4 +6,4 @@ A verificação de pacotes assinados e a rejeição de links dentro da instalaç
 
 No Windows, use o atualizador do launcher ou extraia o ZIP Windows x64 em uma pasta própria. Se uma versão antiga no Proton não conseguir aplicar esta atualização, execute novamente o [instalador para Linux/Steam Deck](https://github.com/anarqz/InfinityHorizon/tree/v1.0.7#install-on-linux-and-steam-deck).
 
-[Download e notas completas](https://github.com/anarqz/InfinityHorizon/releases/tag/v1.0.7)
+[Download e notas completas](https://github.com/InfinityMP/InfinityHorizon/releases/tag/v1.0.7)

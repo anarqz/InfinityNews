@@ -7,4 +7,4 @@
 
 Download the Windows x64 ZIP below, extract it into its own folder and run `infinity.exe`. Existing installations can use the launcher updater. Linux and Steam Deck use the same build through Proton.
 
-[Download and full notes](https://github.com/anarqz/InfinityHorizon/releases/tag/v1.0.6)
+[Download and full notes](https://github.com/InfinityMP/InfinityHorizon/releases/tag/v1.0.6)
